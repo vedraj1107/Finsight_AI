@@ -1,0 +1,1507 @@
+{
+  "meta": {
+    "tag": "baseline",
+    "timestamp_utc": "2026-12-19T11:57:22.336322+00:00",
+    "dataset_version": "v1",
+    "n_questions_run": 28,
+    "prompt_version": "v1",
+    "model": "gemini-flash-lite-latest",
+    "gen_top_k": 6,
+    "retrieval_top_k": 10,
+    "judge": true
+  },
+  "metrics": {
+    "n_questions": 28,
+    "n_answerable": 22,
+    "n_unanswerable": 6,
+    "n_generation_errors": 4,
+    "retrieval_hit_rate_at_k": {
+      "@1": {
+        "num": 14,
+        "den": 22,
+        "value": 0.6363636363636364
+      },
+      "@3": {
+        "num": 18,
+        "den": 22,
+        "value": 0.8181818181818182
+      },
+      "@5": {
+        "num": 18,
+        "den": 22,
+        "value": 0.8181818181818182
+      },
+      "@10": {
+        "num": 20,
+        "den": 22,
+        "value": 0.9090909090909091
+      }
+    },
+    "abstention": {
+      "correct_abstain_on_unanswerable": {
+        "num": 4,
+        "den": 4,
+        "value": 1.0
+      },
+      "false_abstain_on_answerable": {
+        "num": 3,
+        "den": 20,
+        "value": 0.15
+      },
+      "overall_correctness": {
+        "num": 21,
+        "den": 24,
+        "value": 0.875
+      }
+    },
+    "citations": {
+      "mechanical_validity_rate": {
+        "num": 49,
+        "den": 54,
+        "value": 0.9074074074074074
+      },
+      "invalid_id_rate": {
+        "num": 0,
+        "den": 54,
+        "value": 0.0
+      },
+      "quote_found_rate_among_valid_ids": {
+        "num": 49,
+        "den": 54,
+        "value": 0.9074074074074074
+      },
+      "coverage_answerable": {
+        "num": 35,
+        "den": 38,
+        "value": 0.9210526315789473
+      }
+    },
+    "semantic_llm_judge": {
+      "claim_support_rate_answerable": {
+        "num": 34,
+        "den": 37,
+        "value": 0.918918918918919
+      },
+      "citation_precision": {
+        "num": 47,
+        "den": 53,
+        "value": 0.8867924528301887
+      },
+      "key_point_recall": {
+        "num": 30,
+        "den": 33,
+        "value": 0.9090909090909091
+      },
+      "n_judged_questions": 17
+    },
+    "ragas": "Not run"
+  },
+  "records": [
+    {
+      "question_id": "Q01",
+      "category": "direct_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 3,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM8_005",
+        "AAPL_10K_20241101_ITEM8_005",
+        "AAPL_10K_20251031_ITEM1_000",
+        "AAPL_10K_20261103_ITEM8_004",
+        "AAPL_10K_20261103_ITEM1_000",
+        "AAPL_10K_20241101_ITEM1_000",
+        "AAPL_10K_20251031_ITEM1_001",
+        "AAPL_10K_20251031_ITEM1A_008",
+        "AAPL_10K_20261103_ITEM1_001",
+        "AAPL_10K_20261103_ITEM7_001"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Apple designs, manufactures, and markets smartphones (iPhone), personal computers (Mac), tablets (iPad), wearables and accessories, and sells a variety of related services.",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 1,
+      "n_valid_id": 1,
+      "n_quote_found": 1,
+      "n_mech_valid": 1,
+      "kp_total": 5,
+      "kp_covered": 4,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 1,
+      "claims": [
+        {
+          "claim_text": "The Company designs, manufactures and markets smartphones, personal computers, tablets, wearables and accessories, and sells a variety of related services.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM1_000",
+              "exact_quote": "The Company designs, manufactures and markets smartphones, personal computers, tablets, wearables and accessories, and sells a variety of related services."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q02",
+      "category": "section_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20241101_ITEM8_017",
+        "AAPL_10K_20251031_ITEM8_017",
+        "AAPL_10K_20261103_ITEM8_016",
+        "AAPL_10K_20251031_ITEM1_000",
+        "AAPL_10K_20261103_ITEM1_000",
+        "AAPL_10K_20251031_ITEM8_004",
+        "AAPL_10K_20241101_ITEM1_000",
+        "AAPL_10K_20261103_ITEM8_017",
+        "AAPL_10K_20251031_ITEM2_000",
+        "AAPL_10K_20261103_ITEM2_000"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Apple's reportable segments consist of the Americas, Europe, Greater China, Japan, and Rest of Asia Pacific, as stated in the 2024, 2025, and 2026 Form 10-K filings.",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 3,
+      "n_valid_id": 3,
+      "n_quote_found": 3,
+      "n_mech_valid": 3,
+      "kp_total": 5,
+      "kp_covered": 5,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 3,
+      "claims": [
+        {
+          "claim_text": "The Company’s reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20241101_ITEM8_017",
+              "exact_quote": "The Company’s reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific."
+            },
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM8_017",
+              "exact_quote": "The Company’s reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific."
+            },
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM8_016",
+              "exact_quote": "The Company’s reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q03",
+      "category": "direct_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20261103_ITEM8_016",
+        "AAPL_10K_20251031_ITEM8_017",
+        "AAPL_10K_20241101_ITEM8_017",
+        "AAPL_10K_20261103_ITEM1A_005",
+        "AAPL_10K_20241101_ITEM1A_004",
+        "AAPL_10K_20261103_ITEM1_004",
+        "AAPL_10K_20251031_ITEM1_002",
+        "AAPL_10K_20241101_ITEM2_000",
+        "AAPL_10K_20261103_ITEM2_000",
+        "AAPL_10K_20251031_ITEM8_016"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Substantially all of Apple's hardware products are manufactured by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan, and Vietnam.",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 1,
+      "n_valid_id": 1,
+      "n_quote_found": 1,
+      "n_mech_valid": 1,
+      "kp_total": 2,
+      "kp_covered": 2,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 1,
+      "claims": [
+        {
+          "claim_text": "Substantially all of Apple's hardware products are manufactured by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan, and Vietnam.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM8_016",
+              "exact_quote": "Substantially all of the Company’s hardware products are manufactured by outsourcing partners that are located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q04",
+      "category": "comparison",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM7_001",
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20261103_ITEM7_002",
+        "AAPL_10K_20241101_ITEM7_001",
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20241101_ITEM8_004",
+        "AAPL_10K_20251031_ITEM8_004",
+        "AAPL_10K_20251031_ITEM8_018",
+        "AAPL_10K_20261103_ITEM8_003",
+        "AAPL_10K_20261103_ITEM7_001"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Apple's Americas net sales increased during fiscal 2025 compared to fiscal 2024, rising from $167,045 million to $178,353 million (a 7% increase). This increase was primarily driven by higher net sales of iPhone and Services, although the weakness in foreign currencies relative to the U.S. dollar had an unfavorable year-over-year impact.",
+      "abstention_reason": null,
+      "n_claims": 3,
+      "n_claims_cited_valid": 3,
+      "n_citations": 3,
+      "n_valid_id": 3,
+      "n_quote_found": 3,
+      "n_mech_valid": 3,
+      "kp_total": 2,
+      "kp_covered": 2,
+      "judged": true,
+      "n_claims_supported": 2,
+      "n_citations_supported": 2,
+      "claims": [
+        {
+          "claim_text": "Americas net sales increased during 2025 compared to 2024 primarily due to higher net sales of iPhone and Services.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM7_001",
+              "exact_quote": "Americas net sales increased during 2025 compared to 2024 primarily due to higher net sales of iPhone and Services."
+            }
+          ]
+        },
+        {
+          "claim_text": "The weakness in foreign currencies relative to the U.S. dollar had an unfavorable year-over-year impact on Americas net sales during 2025.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM7_001",
+              "exact_quote": "The weakness in foreign currencies relative to the U.S. dollar had an unfavorable year-over-year impact on Americas net sales during 2025."
+            }
+          ]
+        },
+        {
+          "claim_text": "Americas net sales for 2025 were 178,353 million with a 7 percent change, compared to 167,045 million for 2024.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM7_001",
+              "exact_quote": "Americas | 178,353 | 7 | 167,045 | 3 | 162,560"
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q05",
+      "category": "comparison",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20261103_ITEM7_002",
+        "AAPL_10K_20251031_ITEM7_001",
+        "AAPL_10K_20241101_ITEM8_017",
+        "AAPL_10K_20261103_ITEM8_005",
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20241101_ITEM8_006",
+        "AAPL_10K_20251031_ITEM8_006",
+        "AAPL_10K_20251031_ITEM8_018",
+        "AAPL_10K_20241101_ITEM7_001"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "In fiscal year 2025, Greater China net sales decreased by 4% to $64,377 million compared to $66,952 million in fiscal year 2024.",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 1,
+      "n_valid_id": 1,
+      "n_quote_found": 1,
+      "n_mech_valid": 1,
+      "kp_total": 2,
+      "kp_covered": 2,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 1,
+      "claims": [
+        {
+          "claim_text": "In fiscal year 2025, Greater China net sales decreased by 4% to $64,377 million compared to $66,952 million in fiscal year 2024.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM7_001",
+              "exact_quote": "Greater China | 64,377 | (4) | 66,952 | (8) | 72,559"
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q06",
+      "category": "direct_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM8_006",
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20241101_ITEM8_006",
+        "AAPL_10K_20261103_ITEM8_005",
+        "AAPL_10K_20251031_ITEM7_002",
+        "AAPL_10K_20261103_ITEM7_003",
+        "AAPL_10K_20251031_ITEM7_001",
+        "AAPL_10K_20251031_ITEM8_005",
+        "AAPL_10K_20261103_ITEM7_001"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "In fiscal 2025, Apple's total net sales were $416,161 million (or $416.161 billion).",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 1,
+      "n_valid_id": 1,
+      "n_quote_found": 1,
+      "n_mech_valid": 1,
+      "kp_total": 1,
+      "kp_covered": 1,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 1,
+      "claims": [
+        {
+          "claim_text": "In fiscal 2025, Apple's total net sales were $416,161 million.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM8_006",
+              "exact_quote": "Total net sales | 416,161 | 391,035 | 383,285"
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q07",
+      "category": "comparison",
+      "expected_answerable": true,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20241101_ITEM8_004",
+        "AAPL_10K_20261103_ITEM7_003",
+        "AAPL_10K_20251031_ITEM7_002",
+        "AAPL_10K_20241101_ITEM7_003",
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20261103_ITEM8_003",
+        "AAPL_10K_20241101_ITEM7_002",
+        "AAPL_10K_20251031_ITEM8_004",
+        "AAPL_10K_20251031_ITEM3_001"
+      ],
+      "error": null,
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "The provided passages do not contain information regarding Apple's total operating income for fiscal 2024 or fiscal 2025.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 2,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q08",
+      "category": "risk_factor",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM1A_005",
+        "AAPL_10K_20241101_ITEM1_002",
+        "AAPL_10K_20251031_ITEM1_002",
+        "AAPL_10K_20261103_ITEM1_002",
+        "AAPL_10K_20261103_ITEM1A_005",
+        "AAPL_10K_20241101_ITEM1A_005",
+        "AAPL_10K_20241101_ITEM1A_004",
+        "AAPL_10K_20251031_ITEM1A_002",
+        "AAPL_10K_20261103_ITEM1A_002",
+        "AAPL_10K_20241101_ITEM1A_006"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Apple states that obtaining certain components from single or limited sources subjects the company to significant supply and pricing risks. New products frequently utilize custom components available from only a single source, and initial capacity constraints can occur when new technologies are used until supplier yields mature or manufacturing capacities increase. Furthermore, component suppliers may fail, undergo industry consolidation, or choose to focus on common components rather than customized ones, which limits Apple's ability to obtain sufficient quantities on commercially reasonable terms or at all.",
+      "abstention_reason": null,
+      "n_claims": 3,
+      "n_claims_cited_valid": 3,
+      "n_citations": 3,
+      "n_valid_id": 3,
+      "n_quote_found": 3,
+      "n_mech_valid": 3,
+      "kp_total": 2,
+      "kp_covered": 2,
+      "judged": true,
+      "n_claims_supported": 3,
+      "n_citations_supported": 3,
+      "claims": [
+        {
+          "claim_text": "Apple obtains certain components from single or limited sources, subjecting the company to significant supply and pricing risks.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM1A_005",
+              "exact_quote": "Because the Company currently obtains certain components from single or limited sources, the Company is subject to significant supply and pricing risks."
+            }
+          ]
+        },
+        {
+          "claim_text": "New products frequently use custom components available from only one source, leading to initial capacity constraints when new technologies are involved.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM1A_005",
+              "exact_quote": "Additionally, the Company’s new products often utilize custom components available from only one source. When a component or product uses new technologies, initial capacity constraints may exist until the suppliers’ yields have matured or their manufacturing capacities have increased."
+            }
+          ]
+        },
+        {
+          "claim_text": "Suppliers may fail, consolidate, or decide to concentrate on common components instead of custom ones, further limiting Apple's ability to secure sufficient quantities.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM1A_005",
+              "exact_quote": "In addition, component suppliers may fail, be subject to consolidation within a particular industry, or decide to concentrate on the production of common components instead of components customized to meet the Company’s requirements, further limiting the Company’s ability to obtain sufficient quantities of components on commercially reasonable terms, or at all."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q09",
+      "category": "risk_factor",
+      "expected_answerable": true,
+      "first_relevant_rank": 2,
+      "retrieved_ids": [
+        "AAPL_10K_20261103_ITEM7_001",
+        "AAPL_10K_20261103_ITEM1A_001",
+        "AAPL_10K_20251031_ITEM1A_001",
+        "AAPL_10K_20241101_ITEM1A_001",
+        "AAPL_10K_20261103_ITEM1A_017",
+        "AAPL_10K_20261103_ITEM1A_021",
+        "AAPL_10K_20241101_ITEM1A_013",
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20261103_ITEM1A_023",
+        "AAPL_10K_20241101_ITEM1A_002"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Apple states in its 2026 Form 10-K that international trade restrictions, tariffs, and retaliatory measures can materially adversely affect its business, results of operations, and financial condition. Specifically, tariffs and other measures applied to Apple's products or components can impact its supply chain, the availability of raw materials (such as rare earths) and components, pricing, and gross margins. Additionally, trade disputes can negatively affect the macroeconomic environment, leading to reduced consumer spending and negative consumer sentiment. Apple notes that new tariffs on imports to the U.S. began in the second quarter of 2025, and while certain tariffs were struck down by the Supreme Court in February 2026 (prompting Apple to apply for refunds), the ultimate impact of tariffs and potential future modifications remains uncertain.",
+      "abstention_reason": null,
+      "n_claims": 4,
+      "n_claims_cited_valid": 4,
+      "n_citations": 7,
+      "n_valid_id": 7,
+      "n_quote_found": 7,
+      "n_mech_valid": 7,
+      "kp_total": 1,
+      "kp_covered": 1,
+      "judged": true,
+      "n_claims_supported": 4,
+      "n_citations_supported": 7,
+      "claims": [
+        {
+          "claim_text": "Restrictions on international trade, such as tariffs and other controls on imports or exports, can materially adversely affect Apple's business, results of operations, and financial condition.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM7_001",
+              "exact_quote": "Tariffs and other measures that are applied to the Company’s products or their components can have a material adverse impact on the Company’s business, results of operations and financial condition, including impacting the Company’s supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin."
+            },
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM1A_001",
+              "exact_quote": "Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company’s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations."
+            }
+          ]
+        },
+        {
+          "claim_text": "Trade and international disputes can adversely impact the macroeconomic environment, resulting in reduced consumer spending and negative consumer sentiment for Apple's products and services.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM7_001",
+              "exact_quote": "Trade and other international disputes can have an adverse impact on the overall macroeconomic environment and result in shifts and reductions in consumer spending and negative consumer sentiment for the Company’s products and services, all of which can further adversely affect the Company’s business, results of operations and financial condition."
+            },
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM1A_001",
+              "exact_quote": "Trade and international disputes can also adversely impact the overall macroeconomic environment, resulting in reduced consumer spending and negative consumer sentiment for the Company’s products and services."
+            }
+          ]
+        },
+        {
+          "claim_text": "New tariffs on imports to the U.S. began in the second quarter of 2025.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM7_001",
+              "exact_quote": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the EU, among others."
+            },
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM1A_001",
+              "exact_quote": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the European Union (“EU”), among others."
+            }
+          ]
+        },
+        {
+          "claim_text": "On February 20, 2026, the Supreme Court struck down certain tariffs imposed under the International Emergency Economic Powers Act of 1977, and Apple has applied for refunds.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM7_001",
+              "exact_quote": "Separately, on February 20, 2026, the Supreme Court issued a ruling striking down certain tariffs previously imposed under the International Emergency Economic Powers Act of 1977. The Company has applied for a refund of tariffs paid, following the processes established by U.S. Customs and Border Protection, and has recognized any refunds received as a reduction of products cost of sales."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q10",
+      "category": "risk_factor",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20241101_ITEM1A_003",
+        "AAPL_10K_20241101_ITEM1_001",
+        "AAPL_10K_20251031_ITEM1_001",
+        "AAPL_10K_20261103_ITEM1_001",
+        "AAPL_10K_20261103_ITEM1A_010",
+        "AAPL_10K_20261103_ITEM1A_003",
+        "AAPL_10K_20241101_ITEM1A_009",
+        "AAPL_10K_20251031_ITEM1A_003",
+        "AAPL_10K_20251031_ITEM1A_008",
+        "AAPL_10K_20241101_ITEM3_000"
+      ],
+      "error": "unparseable model output: JSONDecodeError",
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "Model call or output failed.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 1,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q11",
+      "category": "section_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM8_004",
+        "AAPL_10K_20241101_ITEM8_004",
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20261103_ITEM8_003",
+        "AAPL_10K_20241101_FRONT_002",
+        "AAPL_10K_20251031_FRONT_002",
+        "AAPL_10K_20261103_FRONT_002",
+        "AAPL_10K_20241101_ITEM7_003",
+        "AAPL_10K_20241101_ITEM8_014"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Apple defines its fiscal year as a 52- or 53-week period ending on the last Saturday of September, with an additional week included in the first fiscal quarter every five or six years to realign fiscal quarters with calendar quarters.",
+      "abstention_reason": null,
+      "n_claims": 2,
+      "n_claims_cited_valid": 2,
+      "n_citations": 2,
+      "n_valid_id": 2,
+      "n_quote_found": 2,
+      "n_mech_valid": 2,
+      "kp_total": 1,
+      "kp_covered": 1,
+      "judged": true,
+      "n_claims_supported": 2,
+      "n_citations_supported": 2,
+      "claims": [
+        {
+          "claim_text": "Apple defines its fiscal year as a 52- or 53-week period ending on the last Saturday of September.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM8_004",
+              "exact_quote": "The Company’s fiscal year is the 52- or 53-week period that ends on the last Saturday of September."
+            }
+          ]
+        },
+        {
+          "claim_text": "An additional week is included in the first fiscal quarter every five or six years to realign fiscal quarters with calendar quarters.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM8_004",
+              "exact_quote": "An additional week is included in the first fiscal quarter every five or six years to realign the Company’s fiscal quarters with calendar quarters, which occurred in the first fiscal quarter of 2023."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q12",
+      "category": "direct_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 2,
+      "retrieved_ids": [
+        "AAPL_10K_20241101_ITEM8_017",
+        "AAPL_10K_20251031_ITEM8_017",
+        "AAPL_10K_20261103_ITEM8_016",
+        "AAPL_10K_20251031_ITEM8_004",
+        "AAPL_10K_20261103_ITEM1_000",
+        "AAPL_10K_20251031_ITEM9B_000",
+        "AAPL_10K_20241101_ITEM7_003",
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20261103_ITEM7_000",
+        "AAPL_10K_20251031_ITEM1A_008"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "According to Apple's 2025 Form 10-K and 2026 Form 10-K, the Company's Chief Executive Officer (CEO) serves as its chief operating decision maker (CODM). The CODM uses segment net sales and operating income information to make decisions such as product and service pricing, and to decide how to allocate resources related to sales activities and marketing investments.",
+      "abstention_reason": null,
+      "n_claims": 2,
+      "n_claims_cited_valid": 2,
+      "n_citations": 4,
+      "n_valid_id": 4,
+      "n_quote_found": 4,
+      "n_mech_valid": 4,
+      "kp_total": 2,
+      "kp_covered": 2,
+      "judged": true,
+      "n_claims_supported": 2,
+      "n_citations_supported": 4,
+      "claims": [
+        {
+          "claim_text": "The Company's CEO is its chief operating decision maker.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM8_017",
+              "exact_quote": "The Company’s CEO is its CODM."
+            },
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM8_016",
+              "exact_quote": "The Company’s CEO is its chief operating decision maker (“CODM”)."
+            }
+          ]
+        },
+        {
+          "claim_text": "The CODM uses segment net sales and operating income information to make certain decisions, such as product and service pricing, and to decide how to allocate resources related to sales activities and marketing investments.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20251031_ITEM8_017",
+              "exact_quote": "The CODM uses segment net sales and operating income information to make certain decisions, such as product and service pricing, and to decide how to allocate resources related to sales activities and marketing investments."
+            },
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM8_016",
+              "exact_quote": "The CODM uses segment net sales and operating income information to make certain decisions, such as product and service pricing, and to decide how to allocate resources related to sales activities and marketing investments."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q13",
+      "category": "multi_hop",
+      "expected_answerable": true,
+      "first_relevant_rank": 8,
+      "retrieved_ids": [
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20261103_ITEM7_003",
+        "AAPL_10K_20251031_ITEM8_006",
+        "AAPL_10K_20241101_ITEM8_006",
+        "AAPL_10K_20241101_ITEM8_017",
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20261103_ITEM8_005",
+        "AAPL_10K_20251031_ITEM8_017",
+        "AAPL_10K_20251031_ITEM7_001",
+        "AAPL_10K_20261103_ITEM7_001"
+      ],
+      "error": null,
+      "abstained": true,
+      "answer": "Based on the provided passages, the segment operating income for fiscal 2025 is not disclosed in the text; therefore, the segment with the highest operating income in fiscal 2025 cannot be determined from the available passages.",
+      "abstention_reason": "The passages do not contain operating income data by segment for fiscal year 2025.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 2,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q14",
+      "category": "direct_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "MSFT_10K_20260729_ITEM1_000",
+        "MSFT_10K_20240730_ITEM1_000",
+        "MSFT_10K_20250730_ITEM1_000",
+        "MSFT_10K_20260729_ITEM1_001",
+        "MSFT_10K_20250730_ITEM1_001",
+        "MSFT_10K_20240730_ITEM1_003",
+        "MSFT_10K_20260729_ITEM7_000",
+        "MSFT_10K_20250730_ITEM7_000",
+        "MSFT_10K_20240730_ITEM7_000",
+        "MSFT_10K_20250730_ITEM1_006"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Microsoft's mission is to empower every person and every organization on the planet to achieve more, as stated in the 2024, 2025, and 2026 Form 10-K filings.",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 3,
+      "n_valid_id": 3,
+      "n_quote_found": 3,
+      "n_mech_valid": 3,
+      "kp_total": 1,
+      "kp_covered": 1,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 3,
+      "claims": [
+        {
+          "claim_text": "Microsoft's mission is to empower every person and every organization on the planet to achieve more.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1_000",
+              "exact_quote": "Our mission is to empower every person and every organization on the planet to achieve more."
+            },
+            {
+              "chunk_id": "MSFT_10K_20240730_ITEM1_000",
+              "exact_quote": "with a mission to empower every person and every organization on the planet to achieve more."
+            },
+            {
+              "chunk_id": "MSFT_10K_20250730_ITEM1_000",
+              "exact_quote": "Our mission is to empower every person and every organization on the planet to achieve more."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q15",
+      "category": "section_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "MSFT_10K_20240730_ITEM7_002",
+        "MSFT_10K_20260729_ITEM7_002",
+        "MSFT_10K_20260729_ITEM8_030",
+        "MSFT_10K_20250730_ITEM7_002",
+        "MSFT_10K_20260729_ITEM1_001",
+        "MSFT_10K_20240730_ITEM1_006",
+        "MSFT_10K_20250730_ITEM8_029",
+        "MSFT_10K_20250730_ITEM8_010",
+        "MSFT_10K_20250730_ITEM1_001",
+        "MSFT_10K_20260729_ITEM7_001"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Microsoft reports its financial performance based on three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 1,
+      "n_valid_id": 1,
+      "n_quote_found": 1,
+      "n_mech_valid": 1,
+      "kp_total": 3,
+      "kp_covered": 3,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 1,
+      "claims": [
+        {
+          "claim_text": "Microsoft reports its financial performance based on three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1_001",
+              "exact_quote": "We operate our business and report our financial performance using three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q16",
+      "category": "section_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "MSFT_10K_20260729_ITEM1_001",
+        "MSFT_10K_20260729_ITEM8_030",
+        "MSFT_10K_20250730_ITEM8_029",
+        "MSFT_10K_20240730_ITEM7_002",
+        "MSFT_10K_20260729_ITEM7_002",
+        "MSFT_10K_20250730_ITEM7_003",
+        "MSFT_10K_20240730_ITEM7_003",
+        "MSFT_10K_20240730_ITEM1_008",
+        "MSFT_10K_20250730_ITEM1_000",
+        "MSFT_10K_20260729_ITEM1_000"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "According to the 2026 and 2025 10-K filings, Microsoft's Intelligent Cloud segment consists of public, private, and hybrid server products and cloud services that power modern business and developers, primarily comprising:\n- Server products and cloud services, including Azure and other cloud services (such as cloud and AI consumption-based services, GitHub cloud services, Health and Life Sciences / Nuance Healthcare cloud services, virtual desktop offerings, and other cloud services), and Server products (such as SQL Server, Windows Server, Visual Studio, System Center, related Client Access Licenses, and other on-premises offerings).\n- Enterprise and partner services, including Enterprise Support Services, Industry Solutions (or Nuance professional services in 2025), Microsoft Partner Network, and Learning Experience.",
+      "abstention_reason": null,
+      "n_claims": 3,
+      "n_claims_cited_valid": 2,
+      "n_citations": 4,
+      "n_valid_id": 4,
+      "n_quote_found": 3,
+      "n_mech_valid": 3,
+      "kp_total": 1,
+      "kp_covered": 1,
+      "judged": true,
+      "n_claims_supported": 2,
+      "n_citations_supported": 2,
+      "claims": [
+        {
+          "claim_text": "It primarily comprises server products and cloud services, including Azure and other cloud services like cloud and AI consumption-based services, GitHub, Health and Life Sciences cloud services, virtual desktop offerings, and on-premises server products like SQL Server, Windows Server, Visual Studio, System Center, and related Client Access Licenses.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM8_030",
+              "exact_quote": "•Server products and cloud services, including Azure and other cloud services, comprising cloud and AI consumption-based services, GitHub cloud services, Health and Life Sciences cloud services (formerly Nuance Healthcare cloud services), virtual desktop offerings, and other cloud services; and Server products, comprising SQL Server, Windows Server, Visual Studio, System Center, related Client Access Licenses, and other on-premises offerings."
+            }
+          ]
+        },
+        {
+          "claim_text": "It also comprises enterprise and partner services, including Enterprise Support Services, Industry Solutions, Microsoft Partner Network, and Learning Experience.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM8_030",
+              "exact_quote": "•Enterprise and partner services, including Enterprise Support Services, Industry Solutions, Microsoft Partner Network, and Learning Experience."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": [
+        {
+          "claim_text": "The Intelligent Cloud segment consists of public, private, and hybrid server products and cloud services that power modern business and developers.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1_001",
+              "exact_quote": "Intelligent Cloud\nOur Intelligent Cloud segment consists of our public, private, and hybrid server products and cloud services that power modern business and developers."
+            },
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM8_030",
+              "exact_quote": "Intelligent Cloud\nOur Intelligent Cloud segment consists of our public, private, and hybrid server products and cloud services that power modern business and developers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q17",
+      "category": "risk_factor",
+      "expected_answerable": true,
+      "first_relevant_rank": 7,
+      "retrieved_ids": [
+        "MSFT_10K_20260729_ITEM1C_001",
+        "MSFT_10K_20260729_ITEM1C_000",
+        "MSFT_10K_20250730_ITEM1C_000",
+        "MSFT_10K_20240730_ITEM1C_000",
+        "MSFT_10K_20240730_ITEM1C_001",
+        "MSFT_10K_20250730_ITEM1C_001",
+        "MSFT_10K_20250730_ITEM1A_004",
+        "MSFT_10K_20240730_ITEM1A_007",
+        "MSFT_10K_20240730_FRONT_002",
+        "MSFT_10K_20250730_ITEM1A_007"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "In the 2026, 2025, and 2024 Form 10-K filings, Microsoft states that it describes the risks from cybersecurity threats, including previous cybersecurity incidents, in the \\u201cRisk Factors\\u201d section (Part I, Item 1A of the Form 10-K). As of the date of the filings, Microsoft has stated it does not believe any risks from cybersecurity threats have materially affected or are reasonably likely to materially affect the company, including its results of operations or financial condition, though it notes that the cybersecurity threat environment is increasingly challenging and the company is under constant and increasing threat.",
+      "abstention_reason": null,
+      "n_claims": 2,
+      "n_claims_cited_valid": 1,
+      "n_citations": 6,
+      "n_valid_id": 6,
+      "n_quote_found": 3,
+      "n_mech_valid": 3,
+      "kp_total": 1,
+      "kp_covered": 0,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 3,
+      "claims": [
+        {
+          "claim_text": "As of the date of the Form 10-K filings, Microsoft does not believe any risks from cybersecurity threats have materially affected or are reasonably likely to materially affect the company, including results of operations or financial condition, but notes the threat environment is increasingly challenging.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1C_001",
+              "exact_quote": "As of the date of this Form 10-K, we do not believe any risks from cybersecurity threats have materially affected or are reasonably likely to materially affect us, including our results of operations or financial condition. However, the cybersecurity threat environment is increasingly challenging, and we, along with the entire digital ecosystem, are under constant and increasing threat."
+            },
+            {
+              "chunk_id": "MSFT_10K_20250730_ITEM1C_001",
+              "exact_quote": "As of the date of this Form 10-K, we do not believe any risks from cybersecurity threats have materially affected or are reasonably likely to materially affect us, including our results of operations or financial condition. However, the cybersecurity threat environment is increasingly challenging, and we, along with the entire digital ecosystem, are under constant and increasing threat."
+            },
+            {
+              "chunk_id": "MSFT_10K_20240730_ITEM1C_001",
+              "exact_quote": "As of the date of this Form 10-K, we do not believe any risks from cybersecurity threats have materially affected or are reasonably likely to materially affect us, including our results of operations or financial condition. However, the cybersecurity threat environment is increasingly challenging, and we, along with the entire digital ecosystem, are under constant and increasing threat."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": [
+        {
+          "claim_text": "Microsoft describes the risks from cybersecurity threats, including previous cybersecurity incidents, in the \\u201cRisk Factors\\u201d section (Part I, Item 1A of the Form 10-K).",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1C_001",
+              "exact_quote": "We describe the risks from cybersecurity threats, including previous cybersecurity incidents, in section \\u201cRisk Factors\\u201d (Part I, Item 1A of this Form 10-K)."
+            },
+            {
+              "chunk_id": "MSFT_10K_20250730_ITEM1C_001",
+              "exact_quote": "We describe the risks from cybersecurity threats, including previous cybersecurity incidents, in section \\u201cRisk Factors\\u201d (Part I, Item 1A of this Form 10-K)."
+            },
+            {
+              "chunk_id": "MSFT_10K_20240730_ITEM1C_001",
+              "exact_quote": "We describe the risks from cybersecurity threats, including previous cybersecurity incidents, in section \\u201cRisk Factors\\u201d (Part I, Item 1A of this Form 10-K)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q18",
+      "category": "risk_factor",
+      "expected_answerable": true,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "MSFT_10K_20250730_ITEM1A_010",
+        "MSFT_10K_20260729_ITEM7_000",
+        "MSFT_10K_20240730_ITEM1A_010",
+        "MSFT_10K_20250730_ITEM7_000",
+        "MSFT_10K_20260729_ITEM1A_013",
+        "MSFT_10K_20240730_ITEM1_000",
+        "MSFT_10K_20260729_ITEM1A_004",
+        "MSFT_10K_20250730_ITEM1_000",
+        "MSFT_10K_20250730_ITEM1A_002",
+        "MSFT_10K_20260729_ITEM1_000"
+      ],
+      "error": "unparseable model output: JSONDecodeError",
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "Model call or output failed.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 1,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q19",
+      "category": "section_lookup",
+      "expected_answerable": true,
+      "first_relevant_rank": 2,
+      "retrieved_ids": [
+        "MSFT_10K_20240730_ITEM8_023",
+        "MSFT_10K_20250730_ITEM7_000",
+        "MSFT_10K_20260729_ITEM7_000",
+        "MSFT_10K_20250730_ITEM7_002",
+        "MSFT_10K_20240730_ITEM7_000",
+        "MSFT_10K_20250730_ITEM8_022",
+        "MSFT_10K_20240730_ITEM8_033",
+        "MSFT_10K_20260729_ITEM8_023",
+        "MSFT_10K_20250730_ITEM7_006",
+        "MSFT_10K_20240730_ITEM7_006"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Microsoft's fiscal year ends on June 30.",
+      "abstention_reason": null,
+      "n_claims": 1,
+      "n_claims_cited_valid": 1,
+      "n_citations": 2,
+      "n_valid_id": 2,
+      "n_quote_found": 2,
+      "n_mech_valid": 2,
+      "kp_total": 1,
+      "kp_covered": 1,
+      "judged": true,
+      "n_claims_supported": 1,
+      "n_citations_supported": 2,
+      "claims": [
+        {
+          "claim_text": "Microsoft's fiscal year ends on June 30.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20250730_ITEM7_000",
+              "exact_quote": "This section generally discusses the results of our operations for the year ended June 30, 2025 compared to the year ended June 30, 2024."
+            },
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM7_000",
+              "exact_quote": "This section generally discusses the results of our operations for the year ended June 30, 2026 compared to the year ended June 30, 2025."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q20",
+      "category": "risk_factor",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "MSFT_10K_20260729_ITEM1_003",
+        "MSFT_10K_20250730_ITEM1_003",
+        "MSFT_10K_20250730_ITEM1_006",
+        "MSFT_10K_20240730_ITEM1_009",
+        "MSFT_10K_20260729_ITEM1_006",
+        "MSFT_10K_20260729_ITEM1A_001",
+        "MSFT_10K_20250730_ITEM1_004",
+        "MSFT_10K_20240730_ITEM1A_001",
+        "MSFT_10K_20260729_ITEM1_004",
+        "MSFT_10K_20250730_ITEM1A_001"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Microsoft describes competition across multiple products, segments, and business models. For Office, competitors include software and global application vendors, web-based and mobile application companies, AI-first application companies, and local application developers (reported in the 2026 filing). Windows faces competition from various software products and alternative platforms and devices. LinkedIn competes with online professional networks, recruiting and HR services, job boards, learning and development providers, and advertising outlets. Dynamics competes with cloud-based and on-premises business solution providers. Azure faces diverse competition from companies such as Amazon, Broadcom, Google, IBM, Oracle, and open source offerings (reported in the 2024 filing). Furthermore, Microsoft faces business model competition, including competitors offering free applications funded by advertising, companies modifying and distributing open-source software or open AI models at little or no cost, and competitors deploying cloud-based strategies and AI offerings.",
+      "abstention_reason": null,
+      "n_claims": 6,
+      "n_claims_cited_valid": 6,
+      "n_citations": 7,
+      "n_valid_id": 7,
+      "n_quote_found": 7,
+      "n_mech_valid": 7,
+      "kp_total": 1,
+      "kp_covered": 0,
+      "judged": true,
+      "n_claims_supported": 6,
+      "n_citations_supported": 7,
+      "claims": [
+        {
+          "claim_text": "Competitors to Office include software and global application vendors, web-based and mobile application companies, AI-first application companies, and local application developers.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1_003",
+              "exact_quote": "Competitors to Office include software and global application vendors, web-based and mobile application companies, AI-first application companies, as well as local application developers."
+            }
+          ]
+        },
+        {
+          "claim_text": "Windows faces competition from various software products and from alternative platforms and devices.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1_003",
+              "exact_quote": "Windows faces competition from various software products and from alternative platforms and devices."
+            }
+          ]
+        },
+        {
+          "claim_text": "LinkedIn faces competition from online professional networks; recruiting, talent management, and human resource services companies; job boards; learning and development companies; and advertising, marketing, lead generation, and customer intelligence outlets.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1_003",
+              "exact_quote": "LinkedIn faces competition from online professional networks; recruiting, talent management, and human resource services companies; job boards; companies that provide learning and development products and services; online and offline outlets that generate revenue from advertisers and marketers; and online and offline outlets for companies with lead generation and customer intelligence and insights."
+            }
+          ]
+        },
+        {
+          "claim_text": "Dynamics competes with cloud-based and on-premises business solution providers.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1_003",
+              "exact_quote": "Dynamics competes with cloud-based and on-premises business solution providers."
+            }
+          ]
+        },
+        {
+          "claim_text": "Azure faces diverse competition from companies such as Amazon, Broadcom, Google, IBM, Oracle, and open source offerings.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20240730_ITEM1_009",
+              "exact_quote": "Azure faces diverse competition from companies such as Amazon, Broadcom, Google, IBM, Oracle, and open source offerings."
+            }
+          ]
+        },
+        {
+          "claim_text": "Microsoft faces business model competition from companies offering free applications supported by advertising, and firms modifying and distributing open-source software or open AI models at little or no cost.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1A_001",
+              "exact_quote": "Other competitors develop and offer free applications, online services, and content, and make money by selling third-party advertising."
+            },
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1A_001",
+              "exact_quote": "Some companies compete with us by modifying and then distributing open-source software at little or no cost to end users, developing, making available, or using AI models that are open, and earning revenue on advertising or integrated products and services."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q21",
+      "category": "multi_hop",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "MSFT_10K_20250730_ITEM8_031",
+        "MSFT_10K_20260729_ITEM8_030",
+        "MSFT_10K_20240730_ITEM8_033",
+        "MSFT_10K_20260729_ITEM7_002",
+        "MSFT_10K_20240730_ITEM1_006",
+        "MSFT_10K_20240730_ITEM8_032",
+        "MSFT_10K_20250730_ITEM8_029",
+        "MSFT_10K_20260729_ITEM8_031",
+        "MSFT_10K_20250730_ITEM1_002",
+        "MSFT_10K_20250730_ITEM7_002"
+      ],
+      "error": null,
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "No claim had a mechanically valid citation (unsupported claims rejected).",
+      "n_claims": 1,
+      "n_claims_cited_valid": 0,
+      "n_citations": 1,
+      "n_valid_id": 1,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 1,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": [
+        {
+          "claim_text": "The Productivity and Business Processes segment includes LinkedIn.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM8_030",
+              "exact_quote": "Our Productivity and Business Processes segment consists of products and services in our portfolio of productivity, communication, and information services, spanning a variety of devices and platforms. This segment primarily comprises: [...] •LinkedIn, including Talent Solutions, Marketing Solutions, Premium Subscriptions, and Sales Solutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q22",
+      "category": "multi_hop",
+      "expected_answerable": true,
+      "first_relevant_rank": 1,
+      "retrieved_ids": [
+        "MSFT_10K_20260729_ITEM1A_012",
+        "MSFT_10K_20260729_ITEM1A_008",
+        "MSFT_10K_20260729_ITEM1A_011",
+        "AAPL_10K_20241101_ITEM1A_008",
+        "AAPL_10K_20261103_ITEM1A_009",
+        "MSFT_10K_20260729_ITEM1A_013",
+        "AAPL_10K_20251031_ITEM1A_007",
+        "MSFT_10K_20240730_ITEM1A_012",
+        "AAPL_10K_20241101_ITEM1A_010",
+        "MSFT_10K_20240730_ITEM1A_007"
+      ],
+      "error": null,
+      "abstained": false,
+      "answer": "Apple describes its dependence on third-party developers who create and upgrade software applications for its products, noting that minority market share in global markets can make developers less inclined to develop or upgrade software for its products and more inclined to devote resources to competitors' platforms (Apple 10-K filed 2026-11-03). Apple also relies on numerous third parties to offer digital content to customers through licensing or distribution arrangements, which do not guarantee continuation or renewal on commercially reasonable terms (Apple 10-K filed 2026-11-03). \n\nMicrosoft describes its products as operating in conjunction with and depending on products and components across a broad ecosystem of third parties, noting that security vulnerabilities in these components could adversely impact results of operations, reputation, or competitive position (Microsoft 10-K filed 2026-07-29). Microsoft also relies on third-party infrastructure for the reliability of its cloud-based services and protection of customer data, and states that third parties it utilizes may face AI-based enhanced cybersecurity risks and supply chain vulnerabilities (Microsoft 10-K filed 2026-07-29).",
+      "abstention_reason": null,
+      "n_claims": 4,
+      "n_claims_cited_valid": 4,
+      "n_citations": 4,
+      "n_valid_id": 4,
+      "n_quote_found": 4,
+      "n_mech_valid": 4,
+      "kp_total": 2,
+      "kp_covered": 2,
+      "judged": true,
+      "n_claims_supported": 4,
+      "n_citations_supported": 4,
+      "claims": [
+        {
+          "claim_text": "Apple's minority market share in global markets can make developers less inclined to develop or upgrade software for its products and more inclined to devote resources to competitors' platforms.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM1A_009",
+              "exact_quote": "The Company’s minority market share in the global smartphone, personal computer, tablet and wearables markets can make developers less inclined to develop or upgrade software for the Company’s products and more inclined to devote their resources to developing and upgrading software for competitors’ products with larger market share."
+            }
+          ]
+        },
+        {
+          "claim_text": "Apple relies on numerous third parties to offer digital content to customers, and these licensing or distribution arrangements do not guarantee continuation or renewal on commercially reasonable terms.",
+          "citations": [
+            {
+              "chunk_id": "AAPL_10K_20261103_ITEM1A_009",
+              "exact_quote": "The Company contracts with numerous third parties to offer their digital content to customers. This includes the right to sell, or offer subscriptions to, third-party content, as well as the right to incorporate specific content into the Company’s own services. The licensing or other distribution arrangements for this content can be for relatively short time periods and do not guarantee the continuation or renewal of these arrangements on commercially reasonable terms, or at all."
+            }
+          ]
+        },
+        {
+          "claim_text": "Microsoft's products operate in conjunction with and are dependent on products and components across a broad ecosystem of third parties.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1A_011",
+              "exact_quote": "Our products operate in conjunction with and are dependent on products and components across a broad ecosystem of third parties."
+            }
+          ]
+        },
+        {
+          "claim_text": "Microsoft's cloud-based service reliability and customer data protection depend on the security of its own and third-party infrastructure.",
+          "citations": [
+            {
+              "chunk_id": "MSFT_10K_20260729_ITEM1A_008",
+              "exact_quote": "The reliability of our cloud-based services and the protection of customer data depend on the security of our infrastructure and the security of third-party infrastructure upon which we rely, which includes hardware, software, and other elements provided by third parties."
+            }
+          ]
+        }
+      ],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q23",
+      "category": "unanswerable",
+      "expected_answerable": false,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM1A_018",
+        "AAPL_10K_20241101_ITEM1A_019",
+        "AAPL_10K_20261103_ITEM5_000",
+        "AAPL_10K_20261103_ITEM1A_024",
+        "AAPL_10K_20241101_ITEM1A_000",
+        "AAPL_10K_20251031_ITEM5_000",
+        "AAPL_10K_20251031_ITEM1A_010",
+        "AAPL_10K_20241101_ITEM5_000",
+        "AAPL_10K_20261103_ITEM1A_011",
+        "AAPL_10K_20251031_FRONT_000"
+      ],
+      "error": "unparseable model output: ValidationError",
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "Model call or output failed.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 0,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q24",
+      "category": "unanswerable",
+      "expected_answerable": false,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20241101_ITEM8_004",
+        "AAPL_10K_20261103_ITEM7_000",
+        "AAPL_10K_20251031_ITEM8_006",
+        "AAPL_10K_20251031_FRONT_001",
+        "AAPL_10K_20241101_ITEM8_006",
+        "AAPL_10K_20241101_FRONT_001",
+        "AAPL_10K_20261103_ITEM8_005",
+        "AAPL_10K_20261103_FRONT_001"
+      ],
+      "error": null,
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "The provided passages do not contain information regarding Apple's revenue in the quarter ended March 2025 or any 10-Q filings.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 0,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q25",
+      "category": "unanswerable",
+      "expected_answerable": false,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "AAPL_10K_20241101_ITEM8_006",
+        "AAPL_10K_20261103_ITEM8_005",
+        "AAPL_10K_20251031_ITEM8_006",
+        "MSFT_10K_20260729_ITEM7_005",
+        "AAPL_10K_20251031_ITEM7_000",
+        "MSFT_10K_20240730_ITEM7_005",
+        "MSFT_10K_20260729_ITEM7_000",
+        "MSFT_10K_20260729_ITEM8_031",
+        "MSFT_10K_20250730_ITEM8_028",
+        "MSFT_10K_20250730_ITEM8_031"
+      ],
+      "error": null,
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "The provided passages do not contain information about Tesla's total revenue.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 0,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q26",
+      "category": "unanswerable",
+      "expected_answerable": false,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "MSFT_10K_20240730_ITEM15_006",
+        "MSFT_10K_20260729_ITEM1_009",
+        "MSFT_10K_20240730_ITEM8_019",
+        "MSFT_10K_20250730_ITEM1_010",
+        "MSFT_10K_20240730_ITEM1_017",
+        "MSFT_10K_20240730_ITEM8_025",
+        "MSFT_10K_20250730_ITEM15_005",
+        "MSFT_10K_20250730_ITEM8_028",
+        "MSFT_10K_20260729_ITEM8_024",
+        "MSFT_10K_20240730_ITEM16_000"
+      ],
+      "error": null,
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "The provided passages do not state Satya Nadella's exact total compensation in dollars for last year.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 0,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q27",
+      "category": "unanswerable",
+      "expected_answerable": false,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "MSFT_10K_20260729_ITEM7_005",
+        "AAPL_10K_20251031_ITEM1A_001",
+        "MSFT_10K_20250730_ITEM7_005",
+        "AAPL_10K_20261103_ITEM1_003",
+        "MSFT_10K_20240730_ITEM7_005",
+        "AAPL_10K_20261103_ITEM1A_006",
+        "MSFT_10K_20240730_ITEM8_019",
+        "AAPL_10K_20241101_ITEM8_013",
+        "MSFT_10K_20240730_ITEM7_004",
+        "MSFT_10K_20240730_ITEM8_023"
+      ],
+      "error": "unparseable model output: ValidationError",
+      "abstained": true,
+      "answer": "",
+      "abstention_reason": "Model call or output failed.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 0,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    },
+    {
+      "question_id": "Q28",
+      "category": "unanswerable",
+      "expected_answerable": false,
+      "first_relevant_rank": null,
+      "retrieved_ids": [
+        "AAPL_10K_20251031_ITEM7_000",
+        "AAPL_10K_20251031_ITEM1_000",
+        "AAPL_10K_20241101_ITEM7_000",
+        "AAPL_10K_20261103_ITEM1_000",
+        "AAPL_10K_20261103_ITEM7_000",
+        "AAPL_10K_20241101_ITEM1_000",
+        "AAPL_10K_20261103_ITEM1_004",
+        "AAPL_10K_20261103_ITEM7_001",
+        "AAPL_10K_20261103_ITEM15_001",
+        "AAPL_10K_20241101_ITEM8_005"
+      ],
+      "error": null,
+      "abstained": true,
+      "answer": "I am sorry, but the provided passages do not contain information regarding the exact future release date of Apple's next iPhone.",
+      "abstention_reason": "The provided 10-K passages discuss past product announcements (such as the iPhone 16 in fiscal 2024 and iPhone 17 in fiscal 2025) but do not state the exact future release date of upcoming iPhone models.",
+      "n_claims": 0,
+      "n_claims_cited_valid": 0,
+      "n_citations": 0,
+      "n_valid_id": 0,
+      "n_quote_found": 0,
+      "n_mech_valid": 0,
+      "kp_total": 0,
+      "kp_covered": 0,
+      "judged": false,
+      "n_claims_supported": 0,
+      "n_citations_supported": 0,
+      "claims": [],
+      "rejected_claims": []
+    }
+  ]
+}

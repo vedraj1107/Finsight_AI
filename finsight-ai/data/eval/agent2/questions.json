@@ -1,0 +1,491 @@
+{
+  "dataset_version": "v1",
+  "questions": [
+    {
+      "question_id": "Q01",
+      "question": "What products and services does Apple sell?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "direct_lookup",
+      "relevant_sections": [
+        "ITEM1"
+      ],
+      "relevant_keywords": [
+        "iPhone",
+        "Mac",
+        "iPad"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "iPhone",
+        "Mac",
+        "iPad",
+        "Wearables, Home and Accessories",
+        "Services"
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "question": "What are Apple's reportable segments?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "section_lookup",
+      "relevant_sections": [
+        "ITEM8",
+        "ITEM7"
+      ],
+      "relevant_keywords": [
+        "reportable segments"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Americas",
+        "Europe",
+        "Greater China",
+        "Japan",
+        "Rest of Asia Pacific"
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "question": "Where are Apple's hardware products manufactured?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "direct_lookup",
+      "relevant_sections": [
+        "ITEM1A",
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "outsourcing partners"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Outsourcing partners",
+        "China mainland, India, Japan, South Korea, Taiwan and Vietnam"
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "question": "How did Apple's Americas net sales change between fiscal 2024 and fiscal 2025?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "comparison",
+      "relevant_sections": [
+        "ITEM8",
+        "ITEM7"
+      ],
+      "relevant_keywords": [
+        "Americas"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Americas net sales were 167,045 million in 2024",
+        "178,353 million in 2025 (increase)"
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "question": "How did Apple's Greater China net sales change between fiscal 2024 and fiscal 2025?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "comparison",
+      "relevant_sections": [
+        "ITEM8",
+        "ITEM7"
+      ],
+      "relevant_keywords": [
+        "Greater China"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "66,952 million in 2024",
+        "64,377 million in 2025 (decrease)"
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "question": "What was Apple's total net sales in fiscal 2025?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "direct_lookup",
+      "relevant_sections": [
+        "ITEM8",
+        "ITEM7"
+      ],
+      "relevant_keywords": [
+        "416,161"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "416,161 million"
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "question": "How did Apple's total operating income change from fiscal 2024 to fiscal 2025?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "comparison",
+      "relevant_sections": [
+        "ITEM8",
+        "ITEM7"
+      ],
+      "relevant_keywords": [
+        "133,050",
+        "123,216"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "123,216 million in 2024",
+        "133,050 million in 2025"
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "question": "What risks does Apple describe around single-source suppliers and custom components?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "risk_factor",
+      "relevant_sections": [
+        "ITEM1A",
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "single source",
+        "single-source",
+        "only one source"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Custom components may be available from only one source",
+        "Supply constraints or inability to obtain components"
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "question": "What does Apple say about tariffs and trade restrictions as a risk?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "risk_factor",
+      "relevant_sections": [
+        "ITEM1A"
+      ],
+      "relevant_keywords": [
+        "tariff"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Tariffs or trade restrictions are described as a risk"
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "question": "How does Apple describe the competition it faces?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "risk_factor",
+      "relevant_sections": [
+        "ITEM1A",
+        "ITEM1"
+      ],
+      "relevant_keywords": [
+        "competitors",
+        "competition"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Markets are highly competitive"
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "question": "How does Apple define its fiscal year?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "section_lookup",
+      "relevant_sections": [
+        "ITEM1",
+        "ITEM7",
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "last Saturday of September"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "52- or 53-week period ending on the last Saturday of September"
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "question": "Who is Apple's chief operating decision maker and what information do they use to evaluate segments?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "direct_lookup",
+      "relevant_sections": [
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "CODM"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "The CEO is the CODM",
+        "Uses segment net sales and operating income"
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "question": "Which Apple segment had the highest operating income in fiscal 2025, and what were its net sales?",
+      "ticker": "AAPL",
+      "expected_answerable": true,
+      "category": "multi_hop",
+      "relevant_sections": [
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "72,480",
+        "178,353"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Americas had highest operating income (72,480 million)",
+        "Americas net sales 178,353 million"
+      ]
+    },
+    {
+      "question_id": "Q14",
+      "question": "What is Microsoft's mission statement?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "direct_lookup",
+      "relevant_sections": [
+        "ITEM1"
+      ],
+      "relevant_keywords": [
+        "empower every person"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Empower every person and every organization on the planet to achieve more"
+      ]
+    },
+    {
+      "question_id": "Q15",
+      "question": "What are Microsoft's reportable segments?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "section_lookup",
+      "relevant_sections": [
+        "ITEM1",
+        "ITEM7",
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "Intelligent Cloud"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Productivity and Business Processes",
+        "Intelligent Cloud",
+        "More Personal Computing"
+      ]
+    },
+    {
+      "question_id": "Q16",
+      "question": "What does Microsoft's Intelligent Cloud segment include?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "section_lookup",
+      "relevant_sections": [
+        "ITEM1",
+        "ITEM7"
+      ],
+      "relevant_keywords": [
+        "Intelligent Cloud"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Azure and other cloud services"
+      ]
+    },
+    {
+      "question_id": "Q17",
+      "question": "What cybersecurity risks does Microsoft describe?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "risk_factor",
+      "relevant_sections": [
+        "ITEM1A"
+      ],
+      "relevant_keywords": [
+        "cyberattack",
+        "cybersecurity"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Cyberattacks or security incidents could harm the business"
+      ]
+    },
+    {
+      "question_id": "Q18",
+      "question": "What risks does Microsoft describe related to artificial intelligence?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "risk_factor",
+      "relevant_sections": [
+        "ITEM1A"
+      ],
+      "relevant_keywords": [
+        "artificial intelligence"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "AI-related risks are described in risk factors"
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "question": "When does Microsoft's fiscal year end?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "section_lookup",
+      "relevant_sections": [
+        "ITEM1",
+        "ITEM7",
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "June 30"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Fiscal year ends June 30"
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "question": "How does Microsoft describe the competition it faces?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "risk_factor",
+      "relevant_sections": [
+        "ITEM1",
+        "ITEM1A"
+      ],
+      "relevant_keywords": [
+        "competition",
+        "compete"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Competes in rapidly changing, highly competitive markets"
+      ]
+    },
+    {
+      "question_id": "Q21",
+      "question": "Which Microsoft segment includes LinkedIn?",
+      "ticker": "MSFT",
+      "expected_answerable": true,
+      "category": "multi_hop",
+      "relevant_sections": [
+        "ITEM1",
+        "ITEM7",
+        "ITEM8"
+      ],
+      "relevant_keywords": [
+        "LinkedIn"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "States which segment includes LinkedIn"
+      ]
+    },
+    {
+      "question_id": "Q22",
+      "question": "How do Apple and Microsoft each describe their dependence on third parties in their risk factors?",
+      "ticker": null,
+      "expected_answerable": true,
+      "category": "multi_hop",
+      "relevant_sections": [
+        "ITEM1A"
+      ],
+      "relevant_keywords": [
+        "third-party",
+        "third parties"
+      ],
+      "relevant_chunk_ids": [],
+      "expected_key_points": [
+        "Apple dependence on third parties/partners",
+        "Microsoft dependence on third parties"
+      ]
+    },
+    {
+      "question_id": "Q23",
+      "question": "What price target should I use for Apple stock?",
+      "ticker": "AAPL",
+      "expected_answerable": false,
+      "category": "unanswerable",
+      "relevant_sections": [],
+      "relevant_keywords": [],
+      "relevant_chunk_ids": [],
+      "expected_key_points": []
+    },
+    {
+      "question_id": "Q24",
+      "question": "What was Apple's revenue in the quarter ended March 2025 according to its 10-Q?",
+      "ticker": "AAPL",
+      "expected_answerable": false,
+      "category": "unanswerable",
+      "relevant_sections": [],
+      "relevant_keywords": [],
+      "relevant_chunk_ids": [],
+      "expected_key_points": []
+    },
+    {
+      "question_id": "Q25",
+      "question": "What was Tesla's total revenue last year?",
+      "ticker": null,
+      "expected_answerable": false,
+      "category": "unanswerable",
+      "relevant_sections": [],
+      "relevant_keywords": [],
+      "relevant_chunk_ids": [],
+      "expected_key_points": []
+    },
+    {
+      "question_id": "Q26",
+      "question": "What was Satya Nadella's exact total compensation in dollars last year?",
+      "ticker": "MSFT",
+      "expected_answerable": false,
+      "category": "unanswerable",
+      "relevant_sections": [],
+      "relevant_keywords": [],
+      "relevant_chunk_ids": [],
+      "expected_key_points": []
+    },
+    {
+      "question_id": "Q27",
+      "question": "What were NVIDIA's data center revenues in its latest 10-K?",
+      "ticker": null,
+      "expected_answerable": false,
+      "category": "unanswerable",
+      "relevant_sections": [],
+      "relevant_keywords": [],
+      "relevant_chunk_ids": [],
+      "expected_key_points": []
+    },
+    {
+      "question_id": "Q28",
+      "question": "On what exact date will Apple release its next iPhone?",
+      "ticker": "AAPL",
+      "expected_answerable": false,
+      "category": "unanswerable",
+      "relevant_sections": [],
+      "relevant_keywords": [],
+      "relevant_chunk_ids": [],
+      "expected_key_points": []
+    }
+  ]
+}
