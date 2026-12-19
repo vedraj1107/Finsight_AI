@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+numpy
+sentence-transformers
+faiss-cpu
+rank-bm25
+pydantic
+streamlit
+pytest
