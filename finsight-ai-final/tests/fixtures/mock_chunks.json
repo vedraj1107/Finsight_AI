@@ -1,4 +1,0 @@
-[
-  {"chunk_id": "FIXTURE_MSFT_10K_2024_ITEM1_001", "text": "FIXTURE DATA (not real filing text). Microsoft   develops and supports software, services, devices and solutions.", "ticker": "MSFT", "company": "Microsoft", "form": "10-K", "section": "ITEM1"},
-  {"chunk_id": "FIXTURE_AAPL_10K_2024_ITEM1A_001", "text": "FIXTURE DATA (not real filing text). The Company is exposed to supply chain risks.", "ticker": "AAPL", "company": "Apple", "form": "10-K", "section": "ITEM1A"}
-]
