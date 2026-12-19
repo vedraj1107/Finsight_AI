@@ -1,0 +1,15 @@
+{
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "cik": "0000320193",
+  "form": "10-K",
+  "filing_date": "2025-10-31",
+  "report_date": "2025-09-27",
+  "accession_number": "0000320193-25-000079",
+  "primary_doc": "aapl-20250927.htm",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+  "http_status": 200,
+  "html_path": "data/raw/AAPL/0000320193-25-000079/primary.html",
+  "html_bytes": 1520313,
+  "looks_like_10k": true
+}
